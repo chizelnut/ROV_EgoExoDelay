@@ -118,18 +118,6 @@ contact the RoboPI lab (adnanabdullah@ufl.edu) for access.
 
 ---
 
-## Requesting access to the trial data
-
-Researchers seeking the de-identified per-trial behavioural metrics,
-NASA-TLX, and SUS data underlying §5 may request access by emailing the
-corresponding author at the address listed in the manuscript. Requests
-that satisfy the IRB protocol (academic research purpose, no
-re-identification attempts, no redistribution) will be granted. Approved
-requests typically receive the data within one to two weeks, with a
-data-use addendum specifying the IRB-imposed conditions.
-
----
-
 ## License
 
 The source code in this repository (everything in `code/`) is released
